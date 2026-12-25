@@ -1,6 +1,18 @@
 # 研视科技 M03 ｜ 嵌入式分离铭牌
 
-[槽角试片](00-Pocket-Fit.3mf) · [螺丝版](M03-Pocket-Screw.zip) · [胶粘版](M03-Pocket-Tape.zip) · [装配网页](M03-logo.html) · [原分离及一体版](previous.md)
+## 当前推荐：166 × 92 mm 四角 M4 × 25 黑色圆头内六角版
+
+[工程包 M03-Pocket-M4.zip](M03-Pocket-M4.zip) · [分文件目录](M03-Pocket-M4/) · [打印与装配说明](M03-Pocket-M4/README.md) · [整机与分解网页](M03-logo.html) · [整机效果图](M03-overall-M4.png) · [对比与干涉校核图](M03-M4-preview.png)
+
+- 铭牌扩大至 **166 × 92 mm（R9.5）**，Logo 等比放大 **+8%**（`146.9 × 42.3 mm`），M03 四边完全对称居中（左/右 `13.6 mm`，上/下 `24.6 mm`）。
+- 改为四角 **`4 × M4 × 25 mm` 黑色圆头内六角**（ISO 7380-1，孔距 `147 × 73 mm`），与整机 14 颗 M4 拼接螺钉规格统一；包内含 `00-Pocket-Fit-M4.3mf`、`01-M03-M4.3mf`、`02-Logo-M4-AMS.3mf`、`02-Logo-M4-Manual.3mf` 及 5 件 `10 mm` 背面 PETG 衬套 `03-M4x25-Spacers.3mf`（加衬套余牙 `3 mm`，直装余牙 `13 mm`，内壁总深入 `20.3 mm < 25 mm` 拼接耳）。
+- 整机完整零件与螺丝汇总见根目录 [BOM.md](../BOM.md)。
+
+---
+
+## 旧版归档：156 × 64 mm（双 M3 / 胶粘版）
+
+[槽角试片](00-Pocket-Fit.3mf) · [螺丝版](M03-Pocket-Screw.zip) · [胶粘版](M03-Pocket-Tape.zip) · [原分离及一体版](previous.md)
 
 ![螺丝安装顺序](M03-exploded.png)
 
