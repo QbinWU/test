@@ -4,8 +4,9 @@
 
 | 文件 | 内容 |
 | --- | --- |
-| [研视科技 · 整机预览与五步安装](M03-logo/M03-logo.html) · [效果图](M03-logo/M03-Insight.png) | 黑色无槽 M03，156 × 64 mm 圆角铭牌，可选黑底白字、全黑浮雕或原色贴膜 |
-| [M03 铭牌与无槽面板](M03-logo/M03-Insight.zip) · [定位纸样](M03-logo/M03-fit.pdf) · [原色贴膜](M03-logo/Insight-film.pdf) | P1S 单色试打工程、STL 和说明。新面板使用此包第 1 盘替代 V2.2 的 M03，其他板件沿用原版 |
+| [M03 一体嵌色 3MF](M03-logo/M03-Inlay-P1S.3mf) · [分区与涂色说明](M03-logo/) · [整机及五步安装](M03-logo/M03-logo.html) | P1S，1 个对象、8 个可配色子零件。替代 V2.2 的 M03，默认黑白同层换色，图文与面板齐平 |
+| [旧版独立铭牌 · 整机预览](M03-logo/separate.html) · [效果图](M03-logo/M03-Insight.png) | 黑色无槽 M03，156 × 64 mm 圆角铭牌，可选黑底白字、全黑浮雕或原色贴膜 |
+| [旧版独立铭牌与无槽面板](M03-logo/M03-Insight.zip) · [定位纸样](M03-logo/M03-fit.pdf) · [原色贴膜](M03-logo/Insight-film.pdf) | P1S 单色试打工程、STL 和说明。新面板使用此包第 1 盘替代 V2.2 的 M03，其他板件沿用原版 |
 | [旧版无字徽标预览](M03-logo/A-original.html) · [效果图](M03-logo/M03-preview.jpg) | 旧版有槽 M03 的安装参考 |
 | [旧版 M03 A 版试打包](M03-logo/M03-A-print.zip) · [定位纸样](M03-logo/M03-A-layout.pdf) | 44 mm 居中徽标，P1S 单色 3MF、STL、A4 纸样及安装说明。彩色效果需另行上色或分配耗材 |
 | [V2.2 PETG HF 工程包](V2.2-PETG.zip) | 70 mm 内腔，M02 封闭，含三机工程、拼接耳小样、说明及图解 |
