@@ -4,10 +4,12 @@
 
 | 文件 | 内容 |
 | --- | --- |
-| [完整拼装零件与螺丝清单 (BOM)](BOM.md) | 整机 6 块主壳 + 护圈 + M03 四角 M4×25 铭牌 + 合并 M4 紧固件与工具清单 |
-| [M03 四角 M4×25 黑色内六角版](M03-logo/M03-Pocket-M4.zip) · [工程目录](M03-logo/M03-Pocket-M4/) · [整机效果图](M03-logo/M03-overall-M4.png) | **当前推荐**：166×92 mm（R9.5、Logo +8%），含槽角试片、M03、AMS/Manual 铭牌与 10 mm 背面衬套 |
+| [内侧遮缝片与测量片](V22-Bridge.zip) · [安装图](V22-Bridge.png) · [旋转查看](V22-Bridge.html) | 免打孔，沿用 M4 × 20。先查台阶和翘曲，补片仅遮缝。 |
+| [M03 四角 M4 × 20 工程](M03-logo/M03-M4x20.zip) · [装好效果](M03-logo/M03-M4x20.png) · [整机与分解](M03-logo/M03-logo.html) | 166 × 92 mm，四角 M4，直装无衬套。与 25 mm 版共用壳体和铭牌。 |
+| [完整拼装零件与螺丝清单 (BOM)](BOM.md) | 整机 6 块主壳 + 护圈 + M03 四角 M4×20 / 25 铭牌 + 合并 M4 紧固件与工具清单 |
+| [M03 四角 M4×25 黑色内六角版](M03-logo/M03-Pocket-M4.zip) · [工程目录](M03-logo/M03-Pocket-M4/) · [整机效果图](M03-logo/M03-overall-M4.png) | 25 mm 螺钉版：166×92 mm（R9.5、Logo +8%），含槽角试片、M03、AMS/Manual 铭牌与 10 mm 背面衬套 |
 | [旧版嵌入式螺丝版 (2×M3)](M03-logo/M03-Pocket-Screw.zip) · [免孔胶粘版](M03-logo/M03-Pocket-Tape.zip) | 156×64 mm、1.5 mm 深定位槽，分别搭配双 M3 带孔和无孔铭牌 |
-| [槽角试片 (M3)](M03-logo/00-Pocket-Fit.3mf) · [整机分解图 (已更新 M4×25)](M03-logo/M03-logo.html) · [装配说明](M03-logo/) | 网页已更新为 166×92 四角 M4×25 黑色内六角 + 10 mm 衬套视图，默认整机视角 |
+| [槽角试片 (M3)](M03-logo/00-Pocket-Fit.3mf) · [整机分解图 (已更新 M4×25)](M03-logo/M03-Pocket-M4/M03-logo.html) · [装配说明](M03-logo/) | 网页已更新为 166×92 四角 M4×25 黑色内六角 + 10 mm 衬套视图，默认整机视角 |
 | [原分离版和试片](M03-logo/M03-Separate.zip) · [使用说明](M03-logo/previous.md) | 先测局部文字，再打完整浮雕铭牌，面板可单独打印 |
 | [M03 一体朝上版](M03-logo/M03-FaceUp.zip) · [整机预览](M03-logo/M03-faceup.html) | 8 个独立配色区，Logo 在最后 3 层，内腔加支撑 |
 | [旧版 M03 一体嵌色 3MF](M03-logo/M03-Inlay-P1S.3mf) · [分区与涂色说明](M03-logo/inlay.md) · [整机及五步安装](M03-logo/M03-inlay.html) | P1S，1 个对象、8 个可配色子零件。替代 V2.2 的 M03，默认黑白同层换色，图文与面板齐平 |
