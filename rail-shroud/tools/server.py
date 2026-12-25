@@ -13,7 +13,7 @@ page="""<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name=viewpor
 <main><b>V2.2　/　PETG HF</b><h1>步进梁遮蔽罩工程包</h1><p>V2.2-PETG.zip · 895 KB · 共 7 个文件</p>
 <a id=zip href="/V2.2-PETG.zip" download>下载完整 ZIP</a><button id=save>备用方式 · 另存到电脑</button><div id=info role=status></div>
 <hr><p>也可单独下载打印工程</p><nav><a href="/P1S.3mf" download>P1S 工程</a><a href="/P2S.3mf" download>P2S 工程</a><a href="/H2D.3mf" download>H2D 工程</a></nav>
-<small>请在本地电脑浏览器中操作。此版本使用 PETG HF，使用 PLA Basic 需更换材料配置并重新切片。打印前请先确认四角安装孔位。</small></main>
+<hr><a href="/M03-logo.html">查看 M03 徽标配色与位置</a><small>请在本地电脑浏览器中操作。此版本使用 PETG HF，使用 PLA Basic 需更换材料配置并重新切片。打印前请先确认四角安装孔位。</small></main>
 <script>
 document.querySelector('button').onclick=async()=>{let t=document.getElementById('info'),n='V2.2-PETG.zip';try{
 let h=window.showSaveFilePicker?await window.showSaveFilePicker({suggestedName:n}):null;
@@ -25,6 +25,8 @@ class Handler(BaseHTTPRequestHandler):
  def do_GET(self):
   path=urlsplit(self.path).path
   if path=='/': name=None;data=page
+  elif path=='/M03-logo.html' and Path('/workspace/M03-logo.html').is_file():
+   name=None;data=Path('/workspace/M03-logo.html').read_bytes()
   elif path in files:name,data=files[path]
   else:return self.send_error(404)
   self.send_response(200)
