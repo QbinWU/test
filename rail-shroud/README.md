@@ -4,8 +4,10 @@
 
 | 文件 | 内容 |
 | --- | --- |
-| [分离版和试片](M03-logo/M03-Separate.zip) · [使用说明](M03-logo/) | 先测局部文字，再打完整浮雕铭牌，面板可单独打印 |
-| [M03 一体朝上版](M03-logo/M03-FaceUp.zip) · [整机预览](M03-logo/M03-logo.html) | 8 个独立配色区，Logo 在最后 3 层，内腔加支撑 |
+| [嵌入式螺丝版](M03-logo/M03-Pocket-Screw.zip) · [免孔胶粘版](M03-logo/M03-Pocket-Tape.zip) | 1.5 mm 深定位槽，分别搭配带孔和无孔铭牌 |
+| [槽角试片](M03-logo/00-Pocket-Fit.3mf) · [整机分解图](M03-logo/M03-logo.html) · [装配说明](M03-logo/) | 先试装再打印 M03，试片约 21 分钟 |
+| [原分离版和试片](M03-logo/M03-Separate.zip) · [使用说明](M03-logo/previous.md) | 先测局部文字，再打完整浮雕铭牌，面板可单独打印 |
+| [M03 一体朝上版](M03-logo/M03-FaceUp.zip) · [整机预览](M03-logo/M03-faceup.html) | 8 个独立配色区，Logo 在最后 3 层，内腔加支撑 |
 | [旧版 M03 一体嵌色 3MF](M03-logo/M03-Inlay-P1S.3mf) · [分区与涂色说明](M03-logo/inlay.md) · [整机及五步安装](M03-logo/M03-inlay.html) | P1S，1 个对象、8 个可配色子零件。替代 V2.2 的 M03，默认黑白同层换色，图文与面板齐平 |
 | [旧版独立铭牌 · 整机预览](M03-logo/separate.html) · [效果图](M03-logo/M03-Insight.png) | 黑色无槽 M03，156 × 64 mm 圆角铭牌，可选黑底白字、全黑浮雕或原色贴膜 |
 | [旧版独立铭牌与无槽面板](M03-logo/M03-Insight.zip) · [定位纸样](M03-logo/M03-fit.pdf) · [原色贴膜](M03-logo/Insight-film.pdf) | P1S 单色试打工程、STL 和说明。新面板使用此包第 1 盘替代 V2.2 的 M03，其他板件沿用原版 |
