@@ -4,8 +4,10 @@
 
 | 文件 | 内容 |
 | --- | --- |
-| [M03 徽标预览](M03-logo/M03-logo.html) · [效果图](M03-logo/M03-preview.jpg) | 黑色 PETG HF，3 种位置、4 种配色，可离线打开 |
-| [M03 A 版试打包](M03-logo/M03-A-print.zip) · [定位纸样](M03-logo/M03-A-layout.pdf) | 44 mm 居中徽标，P1S 单色 3MF、STL、A4 纸样及安装说明。彩色效果需另行上色或分配耗材 |
+| [研视科技 · 整机预览与五步安装](M03-logo/M03-logo.html) · [效果图](M03-logo/M03-Insight.png) | 黑色无槽 M03，156 × 64 mm 圆角铭牌，可选黑底白字、全黑浮雕或原色贴膜 |
+| [M03 铭牌与无槽面板](M03-logo/M03-Insight.zip) · [定位纸样](M03-logo/M03-fit.pdf) · [原色贴膜](M03-logo/Insight-film.pdf) | P1S 单色试打工程、STL 和说明。新面板使用此包第 1 盘替代 V2.2 的 M03，其他板件沿用原版 |
+| [旧版无字徽标预览](M03-logo/A-original.html) · [效果图](M03-logo/M03-preview.jpg) | 旧版有槽 M03 的安装参考 |
+| [旧版 M03 A 版试打包](M03-logo/M03-A-print.zip) · [定位纸样](M03-logo/M03-A-layout.pdf) | 44 mm 居中徽标，P1S 单色 3MF、STL、A4 纸样及安装说明。彩色效果需另行上色或分配耗材 |
 | [V2.2 PETG HF 工程包](V2.2-PETG.zip) | 70 mm 内腔，M02 封闭，含三机工程、拼接耳小样、说明及图解 |
 | [V2.2 五步安装图解](V2.2.html) | 排板、穿螺丝、合排、走线、机架安装 |
 | [V2.2 四孔纸样](V2.2-hole-check.pdf) | A4 纸 100% 原尺寸打印，核对每页 100 mm 校验线 |
