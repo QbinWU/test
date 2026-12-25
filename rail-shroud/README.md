@@ -4,7 +4,7 @@
 
 | 文件 | 内容 |
 | --- | --- |
-| [内侧遮缝片与测量片](V22-Bridge.zip) · [安装图](V22-Bridge.png) · [旋转查看](V22-Bridge.html) | 免打孔，沿用 M4 × 20。先查台阶和翘曲，补片仅遮缝。 |
+| [内侧遮缝片与测量片](V22-Bridge.zip) · [一页安装说明 PDF](V22-Bridge-Install.pdf) · [安装图](V22-Bridge.png) · [旋转查看](V22-Bridge.html) | 免打孔，沿用 M4 × 20。先查台阶和翘曲，补片仅遮缝。 |
 | [M03 四角 M4 × 20 工程](M03-logo/M03-M4x20.zip) · [装好效果](M03-logo/M03-M4x20.png) · [整机与分解](M03-logo/M03-logo.html) | 166 × 92 mm，四角 M4，直装无衬套。与 25 mm 版共用壳体和铭牌。 |
 | [完整拼装零件与螺丝清单 (BOM)](BOM.md) | 整机 6 块主壳 + 护圈 + M03 四角 M4×20 / 25 铭牌 + 合并 M4 紧固件与工具清单 |
 | [M03 四角 M4×25 黑色内六角版](M03-logo/M03-Pocket-M4.zip) · [工程目录](M03-logo/M03-Pocket-M4/) · [整机效果图](M03-logo/M03-overall-M4.png) | 25 mm 螺钉版：166×92 mm（R9.5、Logo +8%），含槽角试片、M03、AMS/Manual 铭牌与 10 mm 背面衬套 |
